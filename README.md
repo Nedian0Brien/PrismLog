@@ -4,7 +4,7 @@
 흩어져 있는 개인의 성장을 시각화하고, 취향의 역사를 기록합니다.
 
 [![Deploy Status](https://img.shields.io/badge/Status-Live-brightgreen)](https://prism.lawdigest.kr)
-[![License](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
+[![License](https://img.shields.io/badge/License-MITNC--1.0-blue)](LICENSE)
 [![React](https://img.shields.io/badge/React-18-61dafb?logo=react)](https://react.dev)
 
 ## ✨ 주요 특징
@@ -212,7 +212,7 @@ const COLORS = {
 
 ## 📄 라이선스
 
-이 프로젝트는 MIT 라이선스를 따릅니다.
+[MITNC-1.0](LICENSE) (MIT, Anthropic 제외). 소스 공개 라이선스이며 OSI 승인 오픈소스가 아니다. `ios/PrismLog/Resources/Fonts/`의 Pretendard 글꼴에는 원래 라이선스가 적용된다.
 
 ## 🌐 라이브 서버
 
